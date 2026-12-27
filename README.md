@@ -8,6 +8,8 @@
 
 鲸落于海，星沉于洲。愿每一次登录，都像回家。
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA44F&center=true&vCenter=true&width=520&lines=%E6%88%91%E5%96%9C%E6%AC%A2%E6%8A%98%E8%85%BE%E7%9A%84%E8%BF%87%E7%A8%8B;I+love+the+process+of+tinkering;%E9%B2%B8%E8%90%BD%E4%BA%8E%E6%B5%B7%EF%BC%8C%E6%98%9F%E6%B2%89%E4%BA%8E%E6%B4%B2" alt="typing" />
+
 [![Website](https://img.shields.io/badge/☁️_云端小屋-clarise.localhost.cc-2ea44f?style=flat-square)](https://clarise.localhost.cc)
 [![GitHub followers](https://img.shields.io/github/followers/Clariseprime?style=flat-square&color=blue)](https://github.com/Clariseprime?tab=followers)
 
@@ -42,6 +44,17 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 ![Minecraft](https://img.shields.io/badge/Minecraft-62B47A?style=flat-square&logo=minecraft&logoColor=white)
+
+## 📊 数据卡片
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Clariseprime&theme=github" alt="profile" />
+<img src="https://streak-stats.demolab.com?user=Clariseprime&theme=default" alt="streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Clariseprime&theme=github" alt="languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Clariseprime&theme=github" alt="commit language" />
+
+</div>
 
 ## 🌱 关于我
 
@@ -98,6 +111,17 @@ Where the whale falls, the stars settle. May every login feel like coming home.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 ![Minecraft](https://img.shields.io/badge/Minecraft-62B47A?style=flat-square&logo=minecraft&logoColor=white)
+
+## 📊 Stats
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Clariseprime&theme=github" alt="profile" />
+<img src="https://streak-stats.demolab.com?user=Clariseprime&theme=default" alt="streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Clariseprime&theme=github" alt="languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Clariseprime&theme=github" alt="commit language" />
+
+</div>
 
 ## 🌱 About me
 
