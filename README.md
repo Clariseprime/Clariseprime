@@ -31,7 +31,7 @@
 |---|---|---|
 | [🐳 鲸落星洲启动器](https://github.com/Clariseprime/jingluo-xingzhou-launcher) | Minecraft 专属启动器：一键进服、增量同步、皮肤预览、自更新 | Electron |
 | [☁️ 云端小屋](https://github.com/Clariseprime/clarise-website) | 个人网站 + 集群面板，纯 Python 标准库零依赖 | Python |
-| [🎰 金牌会服务端](https://github.com/Clariseprime/jinpaihui-server) | Godot 虚拟币游戏后端：账号、钱包、邮件、运营后台 | FastAPI · SQLite |
+| [🎰 金牌会](https://github.com/Clariseprime/jinpaihui) | Godot 虚拟币游戏：客户端+服务端完整开源 | FastAPI · SQLite |
 
 > 每个项目都有八语言 README：简体中文 · English · Español · Português · Русский · Deutsch · 日本語 · Français
 
@@ -98,7 +98,7 @@ Where the whale falls, the stars settle. May every login feel like coming home.
 |---|---|---|
 | [🐳 Jingluo Xingzhou Launcher](https://github.com/Clariseprime/jingluo-xingzhou-launcher) | Dedicated Minecraft launcher: one-click play, incremental sync, skin preview, self-update | Electron |
 | [☁️ Cloud Cottage](https://github.com/Clariseprime/clarise-website) | Personal website + cluster panel, pure Python standard library | Python |
-| [🎰 Jinpaihui Server](https://github.com/Clariseprime/jinpaihui-server) | Godot virtual-currency game backend: accounts, wallet, mail, ops console | FastAPI · SQLite |
+| [🎰 Jinpaihui](https://github.com/Clariseprime/jinpaihui) | Godot virtual-currency game: full client + server open source | FastAPI · SQLite |
 
 > Every project ships an 8-language README: 简体中文 · English · Español · Português · Русский · Deutsch · 日本語 · Français
 
