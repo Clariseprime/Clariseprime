@@ -25,6 +25,7 @@
 |---|---|
 | [🐳 鲸落星洲启动器](https://github.com/Clariseprime/jingluo-xingzhou-launcher) | Minecraft 专属启动器：一键进服、增量同步、皮肤预览 |
 | [☁️ 云端小屋](https://github.com/Clariseprime/clarise-website) | 个人网站 + 集群面板，纯 Python 标准库 |
+| [🎰 金牌会服务端](https://github.com/Clariseprime/jinpaihui-server) | Godot 虚拟币游戏后端：账号、钱包、运营后台 |
 
 ## 💻 常用技术
 
