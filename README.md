@@ -36,6 +36,7 @@
 | [🐳 鲸落星洲启动器](https://github.com/Clariseprime/jingluo-xingzhou-launcher) | Minecraft 专属启动器：一键进服、增量同步、皮肤预览、自更新 | Electron | [![Release](https://img.shields.io/github/v/release/Clariseprime/jingluo-xingzhou-launcher?style=flat-square&color=E8833A)](https://github.com/Clariseprime/jingluo-xingzhou-launcher/releases) |
 | [☁️ 云端小屋](https://github.com/Clariseprime/clarise-website) | 个人网站 + 集群面板，纯 Python 标准库零依赖 | Python | [![Release](https://img.shields.io/github/v/release/Clariseprime/clarise-website?style=flat-square&color=E8833A)](https://github.com/Clariseprime/clarise-website/releases) |
 | [🎰 金牌会](https://github.com/Clariseprime/jinpaihui) | Godot 虚拟币游戏：客户端 + 服务端完整开源 | Godot · FastAPI | [![Release](https://img.shields.io/github/v/release/Clariseprime/jinpaihui?style=flat-square&color=8B1A1A)](https://github.com/Clariseprime/jinpaihui/releases) |
+| [🚀 星伴 StarCompanion](https://github.com/Clariseprime/StarCompanion) | 《星际公民》Windows 舰队管理工具：舰船对比、地点收藏、飞行日志 | WPF · .NET 10 | [![Release](https://img.shields.io/github/v/release/Clariseprime/StarCompanion?style=flat-square&color=E8912D)](https://github.com/Clariseprime/StarCompanion/releases) |
 
 > 三个项目均为 MIT 协议开源；启动器与云端小屋的 README 提供八种语言版本：简体中文 · English · Español · Português · Русский · Deutsch · 日本語 · Français
 
@@ -96,6 +97,7 @@ Where the whale falls, the stars settle. May every login feel like coming home.
 - ⛏️ **Minecraft server "Jingluo Xingzhou"**: a friends-only server with a dedicated one-click launcher, majestic JJThunder terrain + distant horizons
 - ☁️ **Personal website "Cloud Cottage"**: pure Python, zero dependencies, liquid glass + magazine collage, guest/owner dual mode
 - 🎰 **Godot game "Jinpaihui"**: a virtual-currency game for friends — full client + server open source, Windows installer released
+- 🚀 **StarCompanion**: a Star Citizen fleet manager for Windows — ship comparison, location bookmarks and flight logs
 - 🤖 **AI-assisted building**: writing code, running servers, making games and 3D models together with my AI assistants
 
 ## 📌 Featured Projects
@@ -105,6 +107,7 @@ Where the whale falls, the stars settle. May every login feel like coming home.
 | [🐳 Jingluo Xingzhou Launcher](https://github.com/Clariseprime/jingluo-xingzhou-launcher) | Dedicated Minecraft launcher: one-click play, incremental sync, skin preview, self-update | Electron | [![Release](https://img.shields.io/github/v/release/Clariseprime/jingluo-xingzhou-launcher?style=flat-square&color=E8833A)](https://github.com/Clariseprime/jingluo-xingzhou-launcher/releases) |
 | [☁️ Cloud Cottage](https://github.com/Clariseprime/clarise-website) | Personal website + cluster panel, pure Python standard library | Python | [![Release](https://img.shields.io/github/v/release/Clariseprime/clarise-website?style=flat-square&color=E8833A)](https://github.com/Clariseprime/clarise-website/releases) |
 | [🎰 Jinpaihui](https://github.com/Clariseprime/jinpaihui) | Godot virtual-currency game: full client + server open source | Godot · FastAPI | [![Release](https://img.shields.io/github/v/release/Clariseprime/jinpaihui?style=flat-square&color=8B1A1A)](https://github.com/Clariseprime/jinpaihui/releases) |
+| [🚀 StarCompanion](https://github.com/Clariseprime/StarCompanion) | Star Citizen fleet manager for Windows: ship comparison, location bookmarks, flight log | WPF · .NET 10 | [![Release](https://img.shields.io/github/v/release/Clariseprime/StarCompanion?style=flat-square&color=E8912D)](https://github.com/Clariseprime/StarCompanion/releases) |
 
 > All three projects are MIT-licensed. The launcher and Cloud Cottage READMEs ship in eight languages: 简体中文 · English · Español · Português · Русский · Deutsch · 日本語 · Français
 
